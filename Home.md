@@ -17,3 +17,6 @@ used for communication with LIN devices.
 
     git clone git://github.com/lin-bus/linux-lin.git
 
+[Documentation wiki](https://github.com/lin-bus/linux-lin/wiki/)
+
+

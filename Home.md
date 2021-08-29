@@ -19,4 +19,6 @@ used for communication with LIN devices.
 
 [Documentation wiki](https://github.com/lin-bus/linux-lin/wiki/)
 
+slLIN project has been started on [Faculty of Electrical Engineering](https://fel.cvut.cz/) of [Czech Technical University in Prague](https://www.cvut.cz/) under Volkswagen Research contract initiated by Oliver Hartkopp.
 
+List of related CTU FEE CAN projects [https://canbus.pages.fel.cvut.cz/](https://canbus.pages.fel.cvut.cz/)

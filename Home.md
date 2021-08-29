@@ -13,7 +13,7 @@ used for communication with LIN devices.
 
 [SocketCAN and UART Drivers Based LIN-bus Support for Linux](sllin-rtlws14-paper.pdf) [RTLWS14 paper](http://www.osadl.org/RTLWS-Submitted-Papers.rtlws14-submitted-papers.0.html)
 
-[Repository with slLIN source code](https://github.com/ppisa/linux-lin)
+[Repository with slLIN source code](https://github.com/lin-bus/linux-lin)
 
     git clone git://github.com/lin-bus/linux-lin.git
 
